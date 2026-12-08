@@ -1,0 +1,6 @@
+{
+  "name": "Coin Dash",
+  "description": "A fast-paced 2D arcade coin collector game set in a sunlit sky courtyard. Dodge obstacles, chain golden coins, and beat the 60-second timer on desktop or mobile.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
